@@ -1,5 +1,6 @@
 langchain
-langchain-groq
+langchain-classic          # ADDED: Cell 2 and 7 import from langchain_classic
+langchain-ollama           # CHANGED: replaces langchain-groq
 faiss-cpu
 tiktoken
 langchain-community
@@ -19,6 +20,8 @@ openpyxl
 msoffcrypto-tool
 jq
 matplotlib
+rank_bm25                  
+ipykernel                  
 
 # Embedding - 
 langchain-huggingface
